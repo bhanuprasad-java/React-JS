@@ -1,0 +1,62 @@
+//!JS TOPICS NEEDED TO LEARN REACT
+1)var let and const
+2)Template Literals (`${}`)
+3)Arrow Functions
+4)Ternary Operator (? :)
+5)Logical Operators (&&, ||)
+6)Nullish Coalescing Operator (??)
+7)Default Parameters
+8)Array Methods: map, filter, find, forEach
+9)Destructuring
+10)Spread Operator and Rest Parameter
+11)Optional Chaining
+12)Promises
+13)Async/Await
+14)Fetch API
+15)Modules(Import/Export)
+
+//!React Topics
+1. Introduction
+2. History
+3. Key Features
+4. Virtual DOM and Reconciliation
+5. Project Structure
+6. React vs ReactDOM
+7. Components
+8. JSX, Fragments, Expressions
+9. Props
+10. Rendering Lists and Keys
+11. Conditional Rendering
+12. Events
+13. State
+14. Lifecycle Methods (Class Components)
+15. Hooks
+      - useState()
+      - useEffect()
+      - useContext()
+      - useRef()
+      - useMemo()
+      - useCallback()
+16. Adding Styles
+      - Inline CSS
+      - Global CSS
+      - CSS Modules
+      - Tailwind CSS
+17. Form Handling
+18. Axios
+19. Pure Components
+20. React.memo()
+21. Portals
+22. Custom Hooks
+23. React Router
+      - BrowserRouter
+      - Routes
+      - Route
+      - Link
+      - NavLink
+      - useNavigate()
+      - useParams()
+      - useLocation()
+      - Protected Routes
+      - Nested Routes
+24. Lazy Loading and Code Splitting
